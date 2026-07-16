@@ -20,7 +20,7 @@ When a student applies, the form asks for the following information:
 
 ## What are the "LCs" and other lists?
 In the admin panel, you will see a few different sections (collections):
-- **Local Committees (LCs)**: These are your territories or branch locations. The system comes pre-loaded with LCs like **Kathmandu**, **Patan**, **Pokhara**, **KU** (Kathmandu University), and **Lumbini**. You can easily create more (like Bhaktapur) anytime!
+- **Local Committees (LCs)**: These are your territories or branch locations. The system comes pre-loaded with LCs like **Kathmandu**, **Patan**, **Pokhara**, **KU** (Kathmandu University), and **Lumbini**.
 - **Colleges**: The system has a built-in list of over 300 real colleges that are already mapped to these LCs. For example, "Pokhara University" is mapped to "Pokhara". You can add new colleges or change their LC mappings easily.
 - **Submissions**: This is the inbox for all the leads. Every time someone submits the form, it shows up here.
 - **Users**: This is where you can add team members who are allowed to log into the admin panel.
